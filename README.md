@@ -115,4 +115,4 @@ Both models were evaluated across multiple thresholds, and the optimal point was
 
 ```bash
 pip install -r requirements.txt
-python app.py
+python fraud_detection_cost_optimization.py
